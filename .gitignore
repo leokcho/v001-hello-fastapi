@@ -1,0 +1,22 @@
+# Python 가상환경 및 캐시
+.venv/
+__pycache__/
+*.py[cod]
+
+# 프론트엔드 의존성 및 빌드 결과
+node_modules/
+dist/
+.vite/
+
+# 로컬 데이터베이스 (실행 시 자동 생성)
+backend/board.db
+
+# 환경 변수 및 비밀 정보
+.env
+.env.*
+
+# 로그 및 OS/에디터 파일
+*.log
+.DS_Store
+.idea/
+.vscode/
